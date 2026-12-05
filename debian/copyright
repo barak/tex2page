@@ -1,0 +1,25 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: tex2page
+Upstream-Contact: Dorai Sitaram <ds26gte@gmail.com>
+Source: https://github.com/ds26gte/tex2page
+Files-Excluded:
+ 2col.tex
+Comment:
+ Upstream does not make releases; the upstream tarball is generated
+ from the git repository.  2col.tex is excluded because it is taken
+ from The TeXbook, whose terms do not clearly allow redistribution;
+ it is not used by tex2page or its documentation.
+
+Files: *
+Copyright: 1997-2026 Dorai Sitaram
+License: tex2page
+
+Files: debian/*
+Copyright: 2026 Barak A. Pearlmutter <bap@debian.org>
+License: tex2page
+
+License: tex2page
+ Permission to distribute and use this work for any
+ purpose is hereby granted provided this copyright
+ notice is included in the copy.  This work is provided
+ as is, with no warranty of any kind.

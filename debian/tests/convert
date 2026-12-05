@@ -1,0 +1,17 @@
+#!/bin/sh
+# Convert a small plain TeX document and check the HTML output.
+set -e
+cd "${AUTOPKGTEST_TMP:?}"
+cat > t.tex <<'TEX'
+\input tex2page
+\title{Test document}
+\section{Hello}
+Some text with {\it emphasis}.
+\scm{(define (square x) (* x x))}
+\bye
+TEX
+tex2page t
+tex2page t
+grep -q '<h1 class=title>Test document</h1>' t.html
+grep -q '<span class=keyword>define</span>' t.html
+echo "ok"

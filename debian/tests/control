@@ -1,0 +1,2 @@
+Test-Command: debian/tests/convert
+Restrictions: allow-stderr

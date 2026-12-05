@@ -1,0 +1,33 @@
+Source: tex2page
+Section: tex
+Maintainer: Barak A. Pearlmutter <bap@debian.org>
+Build-Depends: debhelper-compat (= 14)
+	, dh-sequence-single-binary
+Standards-Version: 4.7.4
+Vcs-Browser: https://salsa.debian.org/debian/tex2page
+Vcs-Git: https://salsa.debian.org/debian/tex2page.git
+Homepage: https://ds26gte.github.io/tex2page/
+
+Package: tex2page
+Architecture: all
+Depends: ecl
+Recommends: texlive-binaries
+Suggests: ghostscript,
+          imagemagick,
+          netpbm,
+          sbcl,
+          texlive-latex-base,
+          texlive-metapost
+Description: convert TeX and LaTeX documents to HTML
+ TeX2page translates documents written in plain TeX, LaTeX or Eplain
+ into HTML.  It processes TeX macros itself, so documents can define
+ their own commands, and output can be customized further with
+ TeX2page-specific macros and CSS.  Constructs it cannot render
+ directly, such as some mathematics and pictures, are typeset with TeX
+ and included as images.
+ .
+ It also has special support for documents about Lisp and Scheme,
+ including syntax-highlighted code listings.
+ .
+ This package runs the Common Lisp version of TeX2page, by default with
+ ECL; set the environment variable LISP to sbcl to use SBCL instead.

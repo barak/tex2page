@@ -1,0 +1,12 @@
+Version: 5
+
+# Upstream does not tag releases; its version is the date of the last
+# change, which is also the date of the last commit; it is prefixed
+# with 0~ in case upstream ever switches to conventional version numbers.
+Source: https://github.com/ds26gte/tex2page.git
+Matching-Pattern: HEAD
+Mode: git
+Git-Pretty: 0~%cd
+Pgp-Mode: none
+Repacksuffix: +ds
+Dversionmangle: auto

@@ -1,0 +1,16 @@
+tex2page for Debian
+-------------------
+
+Upstream ships TeX2page in several dialects.  This package runs the
+Common Lisp version, /usr/share/tex2page/tex2page.lisp, via the wrapper
+/usr/bin/tex2page.  The Lisp implementation is selected by the LISP
+environment variable as upstream documents; Debian defaults it to ecl.
+If SBCL is installed, LISP=sbcl may be used instead.
+
+The TeX macro files tex2page.tex and tex2page.sty are installed in
+/usr/share/texmf/tex/generic/tex2page, so that documents can use
+\input tex2page or \usepackage{tex2page} when typeset with TeX.
+
+Image generation (for mathematics and pictures TeX2page cannot render
+directly) runs TeX, dvips, Ghostscript, netpbm or ImageMagick, and
+MetaPost, as needed; install those as required.

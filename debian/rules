@@ -1,0 +1,12 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+# Upstream's configure is an interactive dialect selector, not autoconf;
+# the Common Lisp script needs no configuration.
+override_dh_auto_configure:
+
+execute_after_dh_install:
+	install -D -m 755 debian/tex2page.sh debian/tex2page/usr/bin/tex2page
+	chmod 644 debian/tex2page/usr/share/tex2page/tex2page.lisp
