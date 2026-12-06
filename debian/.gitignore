@@ -1,1 +1,6 @@
 !/changelog
+/*.substvars
+/.debhelper/
+/debhelper-build-stamp
+/files
+/tex2page/
