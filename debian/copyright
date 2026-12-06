@@ -12,14 +12,48 @@ Comment:
 
 Files: *
 Copyright: 1997-2026 Dorai Sitaram
-License: tex2page
+License: tex2page or LGPL-2+
+Comment:
+ The COPYING file grants permission to distribute and use, but does
+ not explicitly mention modification.  The author's homepage,
+ https://ds26gte.github.io/ accessed on 6-Dec-2026, which lists
+ tex2page among its items, states:
+ .
+   Everything presented here is freely distributable and freely
+   usable, and comes with no warranty of any kind.  FS (as in GPL,
+   LGPL) bundlers who require a standard license may use the LGPL to
+   bundle any of these items.  Others should find my COPYING file
+   adequate.
+ .
+ Debian therefore distributes tex2page under the LGPL.  As no LGPL
+ version is specified, any version ever published may be chosen
+ (LGPL-2+).
 
 Files: debian/*
 Copyright: 2026 Barak A. Pearlmutter <bap@debian.org>
-License: tex2page
+License: public-domain
 
 License: tex2page
  Permission to distribute and use this work for any
  purpose is hereby granted provided this copyright
  notice is included in the copy.  This work is provided
  as is, with no warranty of any kind.
+
+License: LGPL-2+
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Library General Public
+ License as published by the Free Software Foundation; either
+ version 2 of the License, or (at your option) any later version.
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Library General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU Library General
+ Public License version 2 can be found in
+ "/usr/share/common-licenses/LGPL-2".
+
+License: public-domain
+ These files are placed in the public domain and may be used,
+ modified, and distributed for any purpose without restriction.
