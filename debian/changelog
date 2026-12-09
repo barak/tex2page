@@ -1,3 +1,10 @@
+tex2page (0~20260623+ds-2) unstable; urgency=medium
+
+  * Honour SOURCE_DATE_EPOCH for the "Last modified" colophon and for
+    \today, \time, \day, \month and \year, for reproducible output.
+
+ -- Barak A. Pearlmutter <bap@debian.org>  Wed, 09 Dec 2026 20:50:52 +0000
+
 tex2page (0~20260623+ds-1) unstable; urgency=medium
 
   * Initial release (closes: #1156473)
