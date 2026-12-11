@@ -1,3 +1,9 @@
+tex2page (0~20261210+ds-1) unstable; urgency=medium
+
+  * Upstream commit, merged SOURCE_DATE_EPOCH patch
+
+ -- Barak A. Pearlmutter <bap@debian.org>  Fri, 11 Dec 2026 12:26:28 +0000
+
 tex2page (0~20260623+ds-2) unstable; urgency=medium
 
   * Honour SOURCE_DATE_EPOCH for the "Last modified" colophon and for
